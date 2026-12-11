@@ -1,6 +1,6 @@
 ## Herbie Hadcroft
 **About Me**
-Studying Cybersecurity And Digital Forensics at LBU
+Studying Cybersecurity And Digital Forensics at LBU,
 First Year
 
 
